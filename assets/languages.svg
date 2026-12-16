@@ -2,7 +2,7 @@
   <rect x="0.5" y="0.5" width="479" height="485" rx="10" fill="#0b1f44" stroke="#1e3a78"/>
   <text x="24" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">Languages</text>
   <text x="24" y="62" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d6f2">TypeScript</text>
-  <text x="456" y="62" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#7f93c0">55.9%</text>
+  <text x="456" y="62" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#7f93c0">55.8%</text>
   <rect x="24" y="69" width="432" height="6" rx="3" fill="#162c5c"/>
   <rect x="24" y="69" width="241" height="6" rx="3" fill="#4ea1ff"/>
   <text x="24" y="94" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d6f2">JavaScript</text>
