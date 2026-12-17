@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="486" viewBox="0 0 480 486" role="img" aria-label="Contributions per year">
   <rect x="0.5" y="0.5" width="479" height="485" rx="10" fill="#0b1f44" stroke="#1e3a78"/>
   <text x="24" y="36" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ffffff">Contributions per year</text>
-  <rect x="43.2" y="194" width="48.0" height="242" rx="4" fill="#4ea1ff"/>
-  <text x="67.2" y="186" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d6f2">569</text>
+  <rect x="43.2" y="195" width="48.0" height="241" rx="4" fill="#4ea1ff"/>
+  <text x="67.2" y="187" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d6f2">569</text>
   <text x="67.2" y="458" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#7f93c0">2022</text>
   <rect x="129.6" y="185" width="48.0" height="251" rx="4" fill="#4ea1ff"/>
   <text x="153.6" y="177" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d6f2">592</text>
   <text x="153.6" y="458" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#7f93c0">2023</text>
-  <rect x="216.0" y="127" width="48.0" height="309" rx="4" fill="#4ea1ff"/>
-  <text x="240.0" y="119" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d6f2">727</text>
+  <rect x="216.0" y="128" width="48.0" height="308" rx="4" fill="#4ea1ff"/>
+  <text x="240.0" y="120" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d6f2">727</text>
   <text x="240.0" y="458" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#7f93c0">2024</text>
   <rect x="302.4" y="272" width="48.0" height="164" rx="4" fill="#4ea1ff"/>
   <text x="326.4" y="264" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d6f2">387</text>
   <text x="326.4" y="458" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#7f93c0">2025</text>
   <rect x="388.8" y="90" width="48.0" height="346" rx="4" fill="#4ea1ff"/>
-  <text x="412.8" y="82" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d6f2">815</text>
+  <text x="412.8" y="82" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d6f2">816</text>
   <text x="412.8" y="458" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#7f93c0">2026</text>
 </svg>
